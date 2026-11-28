@@ -1,0 +1,8 @@
+name: first workflow
+on: push
+jobs:
+  first-flow:
+    runs-on: ubuntu-latest
+    steps:
+    - name: grettings
+      run: echo "hello"
